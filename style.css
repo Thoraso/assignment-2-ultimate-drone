@@ -1,0 +1,979 @@
+* {
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0px;
+  border-bottom: 1px solid rgb(229, 229, 229);
+  background-color: rgb(245 243 255);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+body {
+  font-family: "Exo", sans-serif;
+}
+
+.logo {
+  margin: 0;
+  font-family: "Exo", sans-serif;
+}
+
+.navigation {
+  display: flex;
+  gap: 25px;
+  padding-right: 700px;
+  font-family: "Exo", sans-serif;
+}
+
+.navigationLink a {
+  position: relative;
+  color: black;
+  text-decoration: none;
+}
+
+.navigationLink a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 2px;
+  width: 0;
+  background-color: rgb(221, 214, 254);
+  transition:
+    width 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.navigationLink a:hover {
+  color: rgb(127 75 254);
+}
+
+.navigationLink a:hover::after {
+  background-color: rgb(127 75 254);
+  width: 100%;
+}
+
+.logopic {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 600px;
+}
+
+.logoheli {
+  height: 40px;
+  background-color: rgb(142 81 255);
+  border-radius: 15px;
+}
+
+.heromain {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin: 0 auto;
+  padding: 80px 60px;
+  width: 50%;
+  padding-top: 300px;
+}
+
+.textpurp {
+  color: rgb(142, 81, 255);
+}
+
+.imghero {
+  width: 50%;
+  position: relative;
+  border: 2px solid rgb(229, 231, 235);
+  border-radius: 24px;
+  padding: 20px;
+}
+
+.dronepic {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.infopurp {
+  background-color: rgb(142, 81, 255);
+  color: rgb(255, 255, 255);
+  padding: 6px 14px;
+}
+
+.infopurp2 {
+  background-color: rgb(167, 139, 250);
+  color: rgb(255, 255, 255);
+  padding: 5px 14px;
+}
+
+.discount {
+  position: absolute;
+  top: 35px;
+  left: 35px;
+}
+
+.pdata {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.herotname {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.herodesc {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgb(75, 85, 99);
+  margin-bottom: 24px;
+}
+
+.pricehist {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.currentp {
+  font-size: 36px;
+}
+
+.oldp {
+  font-size: 22px;
+  color: rgb(156, 163, 175);
+  text-decoration: line-through;
+}
+
+.saves {
+  background-color: rgb(254, 226, 226);
+  color: rgb(220, 38, 38);
+  padding: 4px 12px;
+}
+
+.installment {
+  color: rgb(107, 114, 128);
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.bttnshero {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.herobtn {
+  padding: 16px 24px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-family: "Exo", sans-serif;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.addcart {
+  background-color: rgb(142, 81, 255);
+  color: rgb(255, 255, 255);
+  border: none;
+}
+
+.addwish {
+  background-color: rgb(255, 255, 255);
+  color: rgb(31, 41, 55);
+  border: 2px solid rgb(209, 213, 219);
+}
+
+.herobtn:hover {
+  transform: scale(1.02);
+}
+
+.specsmain {
+  background-color: rgb(245, 243, 255);
+  padding: 70px 100px;
+}
+
+.specstop {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.specstop h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.specstop p {
+  font-size: 14px;
+  color: rgb(75, 85, 99);
+}
+
+.specscards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  width: 1180px;
+  margin: 0 auto;
+}
+
+.speccard {
+  width: 370px;
+  min-height: 360px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
+  padding: 32px 28px;
+  box-shadow: 0 4px 16px rgb(229, 231, 235);
+  display: flex;
+  flex-direction: column;
+}
+
+.speccard .specicon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.speccard .specicon img {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.speccard h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.speccard p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgb(75, 85, 99);
+  margin-bottom: 20px;
+}
+
+.speccard .specstep {
+  font-size: 10px;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.specbot {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid rgb(243, 244, 246);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.speccard .specbot p {
+  font-size: 11px;
+  line-height: 1.3;
+  color: rgb(156, 163, 175);
+  margin-bottom: 0;
+}
+
+.speccard .specbot .specval {
+  font-size: 20px;
+  line-height: 1.2;
+  color: rgb(75, 45, 130);
+}
+
+.specpurp {
+  background-color: rgb(237, 233, 254);
+}
+
+.speccyan {
+  background-color: rgb(207, 250, 254);
+}
+
+.textcyan {
+  color: rgb(8, 145, 178);
+}
+
+.specgreen {
+  background-color: rgb(209, 250, 229);
+}
+
+.textgreen {
+  color: rgb(5, 150, 105);
+}
+
+.specorange {
+  background-color: rgb(255, 237, 213);
+}
+
+.textorange {
+  color: rgb(234, 88, 12);
+}
+
+.specsky {
+  background-color: rgb(224, 242, 254);
+}
+
+.textsky {
+  color: rgb(2, 132, 199);
+}
+
+.specrose {
+  background-color: rgb(255, 228, 230);
+}
+
+.textrose {
+  color: rgb(225, 29, 72);
+}
+.specbanner {
+  width: 1158px;
+  margin: 40px auto 0 auto;
+  background-color: rgb(127, 45, 254);
+  border-radius: 22px;
+  padding: 36px 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(255, 255, 255);
+}
+
+.bannertext .bannertag {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: rgb(233, 213, 255);
+  margin-bottom: 8px;
+}
+
+.bannertext h3 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.bannertext p {
+  font-size: 13px;
+  color: rgb(243, 232, 255);
+  margin: 0;
+}
+
+.bannerbtn {
+  background-color: rgb(255, 255, 255);
+  color: rgb(127, 45, 254);
+  text-decoration: none;
+  padding: 14px 24px;
+  border-radius: 30px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.bannerbtn img {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
+.bannerbtn:hover {
+  transform: scale(1.03);
+}
+/* check again */
+.revmain {
+  background-color: rgb(255, 255, 255);
+  padding: 80px 60px;
+}
+
+.revtop {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.revtop h2 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.revtop p {
+  font-size: 15px;
+  color: rgb(75, 85, 99);
+}
+
+.revcontent {
+  width: 1158px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.revsummary {
+  width: 340px;
+  background-color: rgb(255, 255, 255);
+  border: 2px solid rgb(229, 231, 235);
+  border-radius: 22px;
+  padding: 32px 28px;
+  text-align: center;
+  position: sticky;
+  top: 90px;
+}
+
+.revscore {
+  font-size: 52px;
+  color: rgb(31, 41, 55);
+  margin: 0 0 8px 0;
+}
+
+.revstars {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.revstars img {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.revcount {
+  font-size: 13px;
+  color: rgb(107, 114, 128);
+  margin-bottom: 24px;
+}
+
+.revbars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgb(229, 231, 235);
+}
+
+.revbarrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: rgb(75, 85, 99);
+}
+
+.revbarrow span {
+  width: 32px;
+}
+
+.revbarbg {
+  flex: 1;
+  height: 8px;
+  background-color: rgb(229, 231, 235);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.revbarfill {
+  height: 100%;
+  background-color: rgb(245, 158, 11);
+  border-radius: 10px;
+}
+
+.bar5 {
+  width: 78%;
+}
+
+.bar4 {
+  width: 15%;
+}
+
+.bar3 {
+  width: 5%;
+}
+
+.bar2 {
+  width: 1.5%;
+}
+
+.bar1 {
+  width: 0.5%;
+}
+
+.revstats {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 20px;
+}
+
+.revstatnum {
+  font-size: 24px;
+  color: rgb(31, 41, 55);
+  margin: 0 0 4px 0;
+}
+
+.revstatlbl {
+  font-size: 12px;
+  color: rgb(107, 114, 128);
+  margin: 0;
+}
+
+.revlist {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.revcard {
+  background-color: rgb(255, 255, 255);
+  border: 2px solid rgb(229, 231, 235);
+  border-radius: 20px;
+  padding: 26px 28px;
+}
+
+.revcardtop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.revuser {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.revavatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: block;
+}
+
+.revuser h4 {
+  font-size: 16px;
+  margin: 0 0 2px 0;
+}
+
+.revrole {
+  font-size: 13px;
+  color: rgb(107, 114, 128);
+  margin: 0 0 6px 0;
+}
+
+.revcardstars {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 13px;
+  color: rgb(75, 85, 99);
+}
+
+.revcardstars img {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
+.revcardstars span {
+  margin-left: 6px;
+}
+
+.revmeta {
+  text-align: right;
+}
+
+.revbadge {
+  display: inline-block;
+  background-color: rgb(237, 233, 254);
+  color: rgb(142, 81, 255);
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 6px;
+}
+
+.revdate {
+  font-size: 12px;
+  color: rgb(156, 163, 175);
+  margin: 0;
+}
+
+.revtext {
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgb(55, 65, 81);
+  margin: 0;
+}
+
+.revmore {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.revmorebtn {
+  background-color: rgb(142, 81, 255);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 30px;
+  padding: 14px 32px;
+  font-size: 15px;
+  font-family: "Exo", sans-serif;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.revmorebtn:hover {
+  background-color: rgb(124, 58, 237);
+}
+.relmain {
+  background-color: rgb(245, 243, 255);
+  padding: 80px 60px;
+}
+
+.reltop {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.reltop h2 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.reltop p {
+  font-size: 15px;
+  color: rgb(75, 85, 99);
+}
+
+.relcards {
+  width: 1158px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.relcard {
+  width: 274px;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(229, 231, 235);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.relcard:hover {
+  border-color: rgb(167, 139, 250);
+}
+
+.relimgbox {
+  position: relative;
+  background-color: rgb(243, 244, 246);
+  padding: 20px;
+  text-align: center;
+}
+
+.relimgbox img {
+  width: 100%;
+  height: 150px;
+  display: block;
+  margin: 0 auto;
+}
+
+.relimgbox .reltag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: rgb(237, 233, 254);
+  color: rgb(142, 81, 255);
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin: 0;
+}
+
+.relbody {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.relbody h3 {
+  font-size: 16px;
+  margin: 0 0 8px 0;
+}
+
+.relbody .reldesc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgb(75, 85, 99);
+  margin: 0 0 20px 0;
+}
+
+.relbot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgb(243, 244, 246);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.relbot .relprice {
+  font-size: 20px;
+  color: rgb(31, 41, 55);
+  margin: 0;
+}
+
+.relbtn {
+  background-color: rgb(142, 81, 255);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 20px;
+  padding: 9px 16px;
+  font-size: 12px;
+  font-family: "Exo", sans-serif;
+  cursor: pointer;
+}
+
+.relbtn:hover {
+  background-color: rgb(124, 58, 237);
+}
+
+.relmore {
+  width: 1158px;
+  margin: 40px auto 0 auto;
+  text-align: center;
+}
+
+.relmorebtn {
+  background-color: rgb(255, 255, 255);
+  color: rgb(142, 81, 255);
+  border: 2px solid rgb(142, 81, 255);
+  border-radius: 30px;
+  padding: 14px 32px;
+  font-size: 15px;
+  font-family: "Exo", sans-serif;
+  cursor: pointer;
+}
+
+.relmorebtn:hover {
+  background-color: rgb(142, 81, 255);
+  color: rgb(255, 255, 255);
+}
+.footmain {
+  background-color: rgb(16, 24, 40);
+  color: rgb(255, 255, 255);
+  padding: 64px 60px 32px 60px;
+}
+
+.footinner {
+  width: 1158px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgb(31, 41, 55);
+}
+
+.footbrand {
+  width: 300px;
+}
+
+.footlogo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.footicon {
+  width: 34px;
+  height: 34px;
+  background-color: rgb(127, 45, 254);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footicon img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.footdesc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgb(209, 213, 219);
+  margin: 0 0 20px 0;
+}
+
+.footsocials {
+  display: flex;
+  gap: 10px;
+}
+
+.footsocbtn {
+  width: 36px;
+  height: 36px;
+  background-color: rgb(31, 41, 55);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.footsocbtn img {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.footsocbtn:hover {
+  background-color: rgb(55, 65, 81);
+}
+
+.footcol {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footcol h4 {
+  font-size: 15px;
+  color: rgb(255, 255, 255);
+  margin: 0 0 6px 0;
+}
+
+.footcol a {
+  font-size: 13px;
+  color: rgb(156, 163, 175);
+  text-decoration: none;
+}
+
+.footcol a:hover {
+  color: rgb(255, 255, 255);
+}
+
+.footbot {
+  width: 1158px;
+  margin: 0 auto;
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: rgb(209, 213, 219);
+}
+
+.footbot p {
+  margin: 0;
+}
+
+.footbot a {
+  color: rgb(209, 213, 219);
+  text-decoration: none;
+}
+
+.footbot a:hover {
+  color: rgb(255, 255, 255);
+}
+
+.footpays {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.footpaycard {
+  background-color: rgb(255, 255, 255);
+  border-radius: 6px;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footpaycard img {
+  height: 18px;
+  display: block;
+}
+.c1 {
+  color: rgb(142, 81, 255);
+}
+
+.c2 {
+  color: rgb(0, 146, 184);
+}
+
+.c3 {
+  color: rgb(0, 153, 102);
+}
+
+.c4 {
+  color: rgb(245, 73, 0);
+}
+
+.c5 {
+  color: rgb(0, 132, 209);
+}
+
+.c6 {
+  color: rgb(236, 0, 63);
+}
+.speccard .textpurp,
+.speccard .specbot .textpurp {
+  color: rgb(142, 81, 255);
+}
+
+.speccard .textcyan,
+.speccard .specbot .textcyan {
+  color: rgb(0, 146, 184);
+}
+
+.speccard .textgreen,
+.speccard .specbot .textgreen {
+  color: rgb(0, 153, 102);
+}
+
+.speccard .textorange,
+.speccard .specbot .textorange {
+  color: rgb(245, 73, 0);
+}
+
+.speccard .textsky,
+.speccard .specbot .textsky {
+  color: rgb(0, 132, 209);
+}
+
+.speccard .textrose,
+.speccard .specbot .textrose {
+  color: rgb(236, 0, 63);
+}
